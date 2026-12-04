@@ -2,6 +2,17 @@
   "owner": "doridori0150",
   "sites": [
     {
+      "name": "nihongo",
+      "title": "にほんご Daily",
+      "description": "N2+ 일본어 학습 웹앱 — 오늘의 단어·문법·문장, 간격 복습, Claude AI 회화",
+      "url": "https://doridori0150.github.io/nihongo/",
+      "repo": "https://github.com/doridori0150/nihongo",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-03T12:53:27Z",
+      "thumb": "thumbs/nihongo.webp",
+      "thumb_at": "2026-11-27T08:39:55+00:00"
+    },
+    {
       "name": "LuckyWeek",
       "title": "럭키 위크",
       "description": "럭키 위크 — 복권 로그라이크(웹)",
@@ -10,7 +21,7 @@
       "language": "JavaScript",
       "pushed_at": "2026-11-30T15:56:52Z",
       "thumb": "thumbs/LuckyWeek.webp",
-      "thumb_at": "2026-11-26T21:37:27+00:00"
+      "thumb_at": "2026-12-04T07:58:10+00:00"
     },
     {
       "name": "market-radar",
@@ -33,17 +44,6 @@
       "pushed_at": "2026-11-22T19:04:23Z",
       "thumb": "thumbs/gamedev-notes.webp",
       "thumb_at": "2026-11-29T20:35:56+00:00"
-    },
-    {
-      "name": "nihongo",
-      "title": "にほんご Daily",
-      "description": "N2+ 일본어 학습 웹앱 — 오늘의 단어·문법·문장, 간격 복습, Claude AI 회화",
-      "url": "https://doridori0150.github.io/nihongo/",
-      "repo": "https://github.com/doridori0150/nihongo",
-      "language": "TypeScript",
-      "pushed_at": "2026-11-22T10:08:12Z",
-      "thumb": "thumbs/nihongo.webp",
-      "thumb_at": "2026-11-27T08:39:55+00:00"
     },
     {
       "name": "ff14-battle-notes",
@@ -79,5 +79,5 @@
       "thumb_at": "2026-11-27T08:39:55+00:00"
     }
   ],
-  "updated_at": "2026-12-01T02:14:11+00:00"
+  "updated_at": "2026-12-04T07:58:10+00:00"
 }
