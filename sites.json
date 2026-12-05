@@ -2,6 +2,17 @@
   "owner": "doridori0150",
   "sites": [
     {
+      "name": "nihongo",
+      "title": "にほんご Daily",
+      "description": "N2+ 일본어 학습 웹앱 — 오늘의 단어·문법·문장, 간격 복습, Claude AI 회화",
+      "url": "https://doridori0150.github.io/nihongo/",
+      "repo": "https://github.com/doridori0150/nihongo",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-05T19:52:01Z",
+      "thumb": "thumbs/nihongo.webp",
+      "thumb_at": "2026-12-04T20:54:53+00:00"
+    },
+    {
       "name": "market-radar",
       "title": "마켓 레이더",
       "description": "주간 마켓 레이더 — 국내/해외 주식시장 주간 정리 (자동 발행)",
@@ -10,17 +21,6 @@
       "language": "HTML",
       "pushed_at": "2026-12-04T23:01:07Z",
       "thumb": "thumbs/market-radar.webp",
-      "thumb_at": "2026-12-04T20:54:53+00:00"
-    },
-    {
-      "name": "nihongo",
-      "title": "にほんご Daily",
-      "description": "N2+ 일본어 학습 웹앱 — 오늘의 단어·문법·문장, 간격 복습, Claude AI 회화",
-      "url": "https://doridori0150.github.io/nihongo/",
-      "repo": "https://github.com/doridori0150/nihongo",
-      "language": "TypeScript",
-      "pushed_at": "2026-12-03T12:53:27Z",
-      "thumb": "thumbs/nihongo.webp",
       "thumb_at": "2026-12-04T20:54:53+00:00"
     },
     {
@@ -79,5 +79,5 @@
       "thumb_at": "2026-12-04T20:54:53+00:00"
     }
   ],
-  "updated_at": "2026-12-05T07:52:26+00:00"
+  "updated_at": "2026-12-05T20:33:43+00:00"
 }
